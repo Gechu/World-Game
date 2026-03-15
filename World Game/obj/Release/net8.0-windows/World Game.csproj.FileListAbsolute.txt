@@ -1,0 +1,356 @@
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\World Game.exe
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\World Game.deps.json
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\World Game.runtimeconfig.json
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\World Game.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\World Game.pdb
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\Google.Protobuf.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\MySql.Data.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\System.Text.Json.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\ZstdSharp.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.csproj.AssemblyReference.cache
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.baml
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\UserTableView.baml
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.g.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.g.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\GameView.g.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\MenuView.g.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\UserTableView.g.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\App.g.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.cache
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.lref
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.baml
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\GameView.baml
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\Views\MenuView.baml
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.g.resources
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfoInputs.cache
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfo.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.csproj.CoreCompileInputs.cache
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.csproj.Up2Date
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\refint\World Game.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.pdb
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game.genruntimeconfig.cache
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\ref\World Game.dll
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\Images\arrow_down.png
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\Images\arrow_up.png
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\Images\no.png
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\Images\none.png
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\Images\yes.png
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\obj\Release\net8.0-windows\World Game_Content.g.cs
+C:\Users\kimla\Downloads\World Game-20250615T194426Z-1-001\World Game\bin\Release\net8.0-windows\Images\yellow.png
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\Images\arrow_down.png
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\Images\arrow_up.png
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\Images\none.png
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\Images\yellow.png
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\Images\no.png
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\Images\yes.png
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\World Game.exe
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\World Game.deps.json
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\World Game.runtimeconfig.json
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\World Game.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\World Game.pdb
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\Google.Protobuf.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\MySql.Data.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\System.Text.Json.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\ZstdSharp.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.csproj.AssemblyReference.cache
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.baml
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\UserTableView.baml
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.g.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.g.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\GameView.g.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\MenuView.g.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\UserTableView.g.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\App.g.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game_Content.g.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.cache
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.lref
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.baml
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\GameView.baml
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\Views\MenuView.baml
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.g.resources
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfoInputs.cache
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfo.cs
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.csproj.CoreCompileInputs.cache
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.csproj.Up2Date
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\refint\World Game.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.pdb
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\World Game.genruntimeconfig.cache
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\ref\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\Images\arrow_down.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\Images\arrow_up.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\Images\no.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\Images\none.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\Images\yellow.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\Images\yes.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\World Game.exe
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\World Game.deps.json
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\World Game.runtimeconfig.json
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\World Game.pdb
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\Google.Protobuf.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\MySql.Data.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\System.Text.Json.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\ZstdSharp.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.csproj.AssemblyReference.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\UserTableView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\GameView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\MenuView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\UserTableView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\App.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game_Content.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.lref
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\GameView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\Views\MenuView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.g.resources
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfoInputs.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfo.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.csproj.CoreCompileInputs.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.csproj.Up2Date
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\refint\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.pdb
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\World Game.genruntimeconfig.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\ref\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\MaterialDesignColors.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\bin\Release\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\World Game Grafika\World Game\obj\Release\net8.0-windows\App.baml
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\Images\arrow_down.png
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\Images\arrow_up.png
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\Images\no.png
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\Images\none.png
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\Images\yellow.png
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\Images\yes.png
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\World Game.exe
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\World Game.deps.json
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\World Game.runtimeconfig.json
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\World Game.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\World Game.pdb
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\Google.Protobuf.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\MaterialDesignColors.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\MySql.Data.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\System.Text.Json.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\ZstdSharp.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\bin\Release\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.csproj.AssemblyReference.cache
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.baml
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\UserTableView.baml
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.g.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.g.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\GameView.g.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\MenuView.g.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\UserTableView.g.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\App.g.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game_Content.g.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.cache
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.lref
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\App.baml
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.baml
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\GameView.baml
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\Views\MenuView.baml
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.g.resources
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfoInputs.cache
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfo.cs
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.csproj.CoreCompileInputs.cache
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.csproj.Up2Date
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\refint\World Game.dll
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.pdb
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\World Game.genruntimeconfig.cache
+C:\Users\szmok\Downloads\World Game-20250620T142212Z-1-001\World Game\obj\Release\net8.0-windows\ref\World Game.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\MaterialDesignColors.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\bin\Release\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\kimla\OneDrive\Pulpit\World Game\obj\Release\net8.0-windows\App.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\Images\arrow_down.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\Images\arrow_up.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\Images\no.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\Images\none.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\Images\yellow.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\Images\yes.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\World Game.exe
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\World Game.deps.json
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\World Game.runtimeconfig.json
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\World Game.pdb
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\Google.Protobuf.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\MaterialDesignColors.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\MySql.Data.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\System.Text.Json.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\ZstdSharp.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\bin\Release\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.csproj.AssemblyReference.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\UserTableView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\GameView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\MenuView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\UserTableView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\App.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game_Content.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.lref
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\App.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\GameView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\Views\MenuView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.g.resources
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfoInputs.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfo.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.csproj.CoreCompileInputs.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.csproj.Up2Date
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\refint\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.pdb
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\World Game.genruntimeconfig.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\8 World Game v2.0\World Game\World Game\obj\Release\net8.0-windows\ref\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\Images\arrow_down.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\Images\arrow_up.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\Images\no.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\Images\none.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\Images\yellow.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\Images\yes.png
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\World Game.exe
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\World Game.deps.json
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\World Game.runtimeconfig.json
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\World Game.pdb
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\Google.Protobuf.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\MaterialDesignColors.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\MySql.Data.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\System.Text.Json.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\ZstdSharp.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\bin\Release\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.csproj.AssemblyReference.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\UserTableView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\MainWindow.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\CountryGuessControl.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\GameView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\MenuView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\UserTableView.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\App.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game_Content.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game_MarkupCompile.lref
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\App.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\MainWindow.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\GameSummaryView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\GameView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\Views\MenuView.baml
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.g.resources
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfoInputs.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.AssemblyInfo.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.csproj.CoreCompileInputs.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.csproj.Up2Date
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\refint\World Game.dll
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.pdb
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\World Game.genruntimeconfig.cache
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\ref\World Game.dll

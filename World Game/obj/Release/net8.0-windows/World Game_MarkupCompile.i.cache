@@ -1,0 +1,20 @@
+﻿World Game
+1.0.0.0
+
+winexe
+C#
+.cs
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\obj\Release\net8.0-windows\
+World_Game
+none
+false
+TRACE;RELEASE;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Users\gbrze\Desktop\Jakieś Pliki i Aplikacje\Studia\Programowanie Obiektowe i Graficzne\Projekt Końcowy - Grzegorz Brzezina, Maciej Kimla, Szymon Mokry\World Game\App.xaml
+6-62769232
+6802173653
+26-2083227190
+2091303136305
+MainWindow.xaml;Views\CountryGuessControl.xaml;Views\GameSummaryView.xaml;Views\GameView.xaml;Views\MenuView.xaml;Views\UserTableView.xaml;
+
+False
+
